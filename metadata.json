@@ -1,0 +1,8 @@
+{
+  "name": "The Life of Vladimir Vladimirovich Putin",
+  "description": "A Motivational Biography (4 parts, 22 chapters) by Walusimbi Leon (50,689+ words), featuring an archival editorial reader, audiobook pipeline, and full manuscript export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
